@@ -1,3 +1,4 @@
+import { checkTaskPunch } from "@/lib/taskPunch";
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { NextResponse } from "next/server";
@@ -45,6 +46,9 @@ export async function POST(
         { status: 401 }
       );
     }
+
+    const blocked = await checkTaskPunch(user);
+    if (blocked) return blocked;
 
     const { id } = await params;
     if (!id || !mongoose.Types.ObjectId.isValid(id)) {

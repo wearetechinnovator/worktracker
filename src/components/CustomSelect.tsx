@@ -11,6 +11,7 @@ interface CustomSelectProps {
   options?: SelectOption[];
   onSelect?: (option: SelectOption) => void;
   disabled?: boolean;
+  onBlocked?: () => void;
   value?: SelectOption;
   placeholder?: string;
 }
@@ -19,6 +20,7 @@ function CustomSelect({
   options = ["Pause", "Complete", "Partially Complete"],
   onSelect,
   disabled = false,
+  onBlocked,
   value: controlledValue,
   placeholder = "Choose",
 }: CustomSelectProps) {
@@ -53,7 +55,7 @@ function CustomSelect({
       <button
         type="button"
         className={`select-trigger ${open ? "is-open" : ""}`}
-        onClick={() => setOpen((prev) => !prev)}
+        onClick={onBlocked ?? (() => setOpen((prev) => !prev))}
         disabled={disabled}
         aria-expanded={open}
         aria-haspopup="listbox"
@@ -66,7 +68,7 @@ function CustomSelect({
         />
       </button>
 
-      {open && (
+      {open && !onBlocked && (
         <div className="select-menu" role="listbox">
           {options.map((option) => (
             <button

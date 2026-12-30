@@ -188,7 +188,7 @@ export default function TasksPage() {
   const handleAddComment = async (taskId: string) => {
     if (!newCommentText.trim() || !user) return;
     if (isViewMode) {
-      toast.error('You are currently in View-Only mode. Please punch in to add comments.');
+      toast.error('You have to punch in first');
       return;
     }
     setSubmittingComment(true);
@@ -604,7 +604,7 @@ export default function TasksPage() {
   const handleStartWork = async (taskId: string) => {
     if (!user) return;
     if (isViewMode) {
-      toast.error('You are currently in View-Only mode. Please punch in to start work on tasks.');
+      toast.error('You have to punch in first');
       return;
     }
     try {
@@ -1311,7 +1311,7 @@ export default function TasksPage() {
       return;
     }
     if (isViewMode) {
-      toast.error('You are currently in View-Only mode. Please punch in to delete tasks.');
+      toast.error('You have to punch in first');
       return;
     }
     const taskTitle = task?.title || 'Task';
@@ -1342,7 +1342,7 @@ export default function TasksPage() {
 
   const openCreateModal = () => {
     if (!isAdmin && isViewMode) {
-      toast.error('Please punch in first to create a task.');
+      toast.error('You have to punch in first');
       return;
     }
 

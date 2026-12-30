@@ -1,3 +1,4 @@
+import { checkTaskPunch } from "@/lib/taskPunch";
 import { NextRequest, NextResponse } from "next/server";
 import mongoose from "mongoose";
 import dbConnect from "@/lib/dbConnect";
@@ -420,6 +421,9 @@ export async function POST(request: NextRequest) {
         { status: 403 }
       );
     }
+
+    const blocked = await checkTaskPunch(employee);
+    if (blocked) return blocked;
 
     const body = await request.json();
 

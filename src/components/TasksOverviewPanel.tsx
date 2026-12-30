@@ -2,6 +2,8 @@
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
+import { usePunch } from '@/context/PunchContext';
+import { toast } from '@/lib/toast';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Loader2,
@@ -99,6 +101,7 @@ export default function TasksOverviewPanel({
   const [userId, setUserId] = useState('');
   const [loading, setLoading] = useState(true);
   const [processingId, setProcessingId] = useState<string | null>(null);
+  const { isViewMode } = usePunch();
   const [error, setError] = useState<string | null>(null);
 
   // Filter States
@@ -383,6 +386,10 @@ export default function TasksOverviewPanel({
   }, [filteredTasks, currentPage]);
 
   const handleStartOrPause = async (task: Task) => {
+    if (isViewMode) {
+      toast.error("You have to punch in first");
+      return;
+    }
     const activeWork = activeWorkFor(task._id);
     const action = activeWork?.status === 'Paused' ? 'resume' : activeWork ? 'pause' : 'start';
     try {
@@ -895,6 +902,7 @@ export default function TasksOverviewPanel({
                   <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexShrink: 0 }}>
                     <div style={{ width: 90 }}>
                       <CustomSelect
+                        onBlocked={isViewMode ? () => toast.error("You have to punch in first") : undefined}
                         options={activeWork ? undefined : ['Start']}
                         disabled={processingId === task._id}
                         onSelect={(option) => void handleWorkAction(task, option)}

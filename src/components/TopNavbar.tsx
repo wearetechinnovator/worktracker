@@ -1392,7 +1392,7 @@ export default function TopNavbar() {
                     !isPunchedIn
                   ) {
                     alert(
-                      'You are currently in View-Only mode because you are punched out. Please punch in first to create tasks.'
+                      'You have to punch in first'
                     );
 
                     return;

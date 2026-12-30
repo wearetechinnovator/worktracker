@@ -1,3 +1,4 @@
+import { checkTaskPunch } from "@/lib/taskPunch";
 import { NextResponse } from "next/server";
 import mongoose from "mongoose";
 
@@ -227,6 +228,9 @@ export async function PATCH(
         }
       );
     }
+
+    const blocked = await checkTaskPunch(user);
+    if (blocked) return blocked;
 
     if (
       !id ||
@@ -1399,6 +1403,9 @@ export async function DELETE(
         }
       );
     }
+
+    const blocked = await checkTaskPunch(user);
+    if (blocked) return blocked;
 
     if (
       !id ||

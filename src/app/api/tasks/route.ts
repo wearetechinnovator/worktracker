@@ -1,3 +1,4 @@
+import { checkTaskPunch } from "@/lib/taskPunch";
 import { NextResponse } from "next/server";
 import mongoose from "mongoose";
 
@@ -497,6 +498,9 @@ export async function POST(
         }
       );
     }
+
+    const blocked = await checkTaskPunch(user);
+    if (blocked) return blocked;
 
     const body =
       await req.json();
