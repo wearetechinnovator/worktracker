@@ -335,7 +335,7 @@ export default function AttendanceSettingsPage() {
             Punch In Timing Duration
           </h3>
 
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "16px",paddingBottom:"10px" }}>
+          <div className="mobile-stack" style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "16px",paddingBottom:"10px" }}>
             <CustomTimePicker
               label="Start Time"
               value={settings.punchInStartTime || ""}
@@ -399,7 +399,7 @@ export default function AttendanceSettingsPage() {
             Employees can punch out only within this configured time window. An approved exception can allow a punch out outside the window.
           </p>
 
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "16px",paddingBottom:"10px" }}>
+          <div className="mobile-stack" style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "16px",paddingBottom:"10px" }}>
             <CustomTimePicker
               label="Start Time"
               value={settings.punchOutStartTime || ""}

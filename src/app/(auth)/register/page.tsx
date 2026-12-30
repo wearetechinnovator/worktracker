@@ -59,11 +59,11 @@ export default function RegisterPage() {
 	
 
 	return (
-		<div className="h-screen w-screen bg-blue-100 flex items-center justify-center">
-	<div className="h-[80%] w-[70%] bg-white flex overflow-hidden rounded-2xl shadow-lg">
+		<div className="auth-screen h-screen w-screen bg-blue-100 flex items-center justify-center">
+	<div className="auth-panel h-[80%] w-[70%] bg-white flex overflow-hidden rounded-2xl shadow-lg">
 
 		{/* Left - Register Image */}
-		<div className="w-1/2 h-full relative overflow-hidden">
+		<div className="auth-art w-1/2 h-full relative overflow-hidden">
 			<img
 				src={registerImage}
 				alt="Register"
@@ -108,7 +108,7 @@ export default function RegisterPage() {
 		</div>
 
 		{/* Right - Register Form */}
-		<div className="w-1/2 h-full flex items-center justify-center">
+		<div className="auth-form w-1/2 h-full flex items-center justify-center">
 			<div
 				className="card"
 				style={{
@@ -314,7 +314,7 @@ export default function RegisterPage() {
 					</Button>
 
 					{/* Login Link */}
-					<p className="flex gap-2 justify-center">
+					<p className="flex flex-wrap gap-2 justify-center">
 						Already have an account?
 
 						<AnimateIcon

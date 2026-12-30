@@ -130,7 +130,7 @@ const DepartmentPage = () => {
   }, [filteredDepartments]);
 
   return (
-    <div style={{ display: 'grid', gridTemplateColumns: showChat ? '1fr 380px' : '1fr', gap: '16px', minHeight: 'calc(100vh - 100px)', transition: 'grid-template-columns 0.3s ease' }}>
+    <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: showChat ? '1fr 380px' : '1fr', gap: '16px', minHeight: 'calc(100vh - 100px)', transition: 'grid-template-columns 0.3s ease' }}>
       {/* Left side: Departments details */}
       <div style={{ display: 'grid', gap: '14px', height: 'fit-content' }}>
         <section className="department-hero">

@@ -3196,7 +3196,7 @@ export default function TasksPage() {
                   </div>
 
                   {/* Top Stats Cards: Status, Employee, Project, Priority */}
-                  <div
+                  <div className="mobile-stack"
                     style={{
                       display: 'grid',
                       gridTemplateColumns: 'repeat(4, 1fr)',

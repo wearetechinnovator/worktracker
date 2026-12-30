@@ -879,7 +879,7 @@ export default function ProjectsPage() {
                   </div>
 
                   {/* Splits: Logs on left, Members on right */}
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 240px', gap: '16px' }}>
+                  <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 240px', gap: '16px' }}>
 
                     {/* Left: Logs */}
                     <div>

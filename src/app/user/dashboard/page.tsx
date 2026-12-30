@@ -81,7 +81,7 @@ export default function Dashboard() {
     <div style={{ width: '100%', minHeight: '100vh', backgroundColor: '#f8fafc', padding: '18px 22px' }}>
       <div style={{ maxWidth: 1600, margin: '0 auto' }}>
         {/* Main 2-Column Layout */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.5fr) minmax(0, 1fr)', gap: 18, alignItems: 'start' }}>
+        <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.5fr) minmax(0, 1fr)', gap: 18, alignItems: 'start' }}>
 
           {/* ── LEFT SIDE ── */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
@@ -94,7 +94,7 @@ export default function Dashboard() {
             </header>
 
             {/* 2. KPI Metric Cards */}
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0,1fr))', gap: 12 }}>
+            <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0,1fr))', gap: 12 }}>
               {/* In Progress */}
               <div style={{ backgroundColor: '#fff', borderRadius: 10, border: '1px solid #e2e8f0', padding: '12px 14px', boxShadow: '0 1px 4px rgba(0,0,0,0.05)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
@@ -163,7 +163,7 @@ export default function Dashboard() {
                 </Link>
               </div>
 
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0,1fr))', gap: 14 }}>
+              <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0,1fr))', gap: 14 }}>
                 <div style={{ backgroundColor: '#f8fafc', borderRadius: 13, padding: '12px 14px', border: '1px solid #e9edf2', display: 'flex', flexDirection: 'column', gap: 10 }}>
                   <span style={{ fontSize: 11.5, color: '#94a3b8', fontWeight: 500 }}>Punch Status</span>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -204,7 +204,7 @@ export default function Dashboard() {
             </div>
 
             {/* 4. Quick Shortcuts */}
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0,1fr))', gap: 12 }}>
+            <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0,1fr))', gap: 12 }}>
               <Link href="/user/tasks" style={{ backgroundColor: '#fff', borderRadius: 10, border: '1px solid #e2e8f0', padding: '18px 20px', boxShadow: '0 1px 4px rgba(0,0,0,0.05)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', textDecoration: 'none', transition: 'box-shadow 0.15s' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
                   <div style={{ width: 40, height: 40, borderRadius: 11, backgroundColor: '#eff6ff', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>

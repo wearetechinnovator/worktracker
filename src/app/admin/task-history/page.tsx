@@ -939,7 +939,7 @@ export default function AdminTaskHistoryPage() {
                   </h4>
                 </div>
 
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, fontSize: '0.8rem', marginTop: 10 }}>
+                <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, fontSize: '0.8rem', marginTop: 10 }}>
                   <div>
                     <div style={{ color: 'var(--text-muted)', fontSize: '0.7rem' }}>Employee</div>
                     <div style={{ fontWeight: 650 }}>

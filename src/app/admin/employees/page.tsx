@@ -900,7 +900,7 @@ export default function EmployeesPage() {
 					style={{
 						display: 'grid',
 						gridTemplateColumns:
-							'repeat(auto-fill, minmax(280px, 1fr))',
+							'repeat(auto-fill, minmax(min(100%, 280px), 1fr))',
 						gap: '14px',
 					}}
 				>

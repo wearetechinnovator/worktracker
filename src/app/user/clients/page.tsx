@@ -915,7 +915,7 @@ export default function ClientsPage() {
                 </div>
               )}
 
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px', marginBottom: '8px' }}>
+              <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px', marginBottom: '8px' }}>
                 <div className="form-group" style={{ marginBottom: 0 }}>
                   <label className="form-label">Client / Company Name *</label>
                   <input
@@ -957,7 +957,7 @@ export default function ClientsPage() {
               </div>
 
               {/* Row: Contract Start Date & Contract End Date */}
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px', marginBottom: '12px' }}>
+              <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px', marginBottom: '12px' }}>
                 <CustomDatePicker
                   label="Contract Start Date"
                   placeholder="Pick start date"
@@ -1143,7 +1143,7 @@ export default function ClientsPage() {
                           </button>
                         </div>
 
-                        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px', marginBottom: '6px' }}>
+                        <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px', marginBottom: '6px' }}>
                           <div>
                             <input
                               type="text"
@@ -1166,7 +1166,7 @@ export default function ClientsPage() {
                           </div>
                         </div>
 
-                        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
+                        <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
                           <div>
                             <input
                               type="email"

@@ -258,7 +258,7 @@ export default function TaskSettingsPage() {
             Configure the prefix and starting sequence number for newly created tasks in your organization.
           </p>
 
-          <div
+          <div className="mobile-stack"
             style={{
               display: "grid",
               gridTemplateColumns: "repeat(2, minmax(0, 1fr))",

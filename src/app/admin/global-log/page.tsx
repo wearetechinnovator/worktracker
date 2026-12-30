@@ -1195,7 +1195,7 @@ export default function GlobalLogsPage() {
                   }
 
                   return (
-                    <div
+                    <div className="mobile-stack"
                       key={key}
                       style={{
                         display: "grid",

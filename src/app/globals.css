@@ -372,23 +372,59 @@ a {
   .main-content {
     padding: 10px 12px !important;
     width: 100% !important;
-    overflow-x: hidden;
+    overflow-x: auto;
   }
 
   /* Transform Sidebar into Mobile Drawer */
   .sidebar {
     position: fixed !important;
     top: 0 !important;
-    /* left: -280px !important; */
+    left: -280px !important;
+    visibility: hidden;
     width: 260px !important;
-    height: 100vh !important;
+    height: 100dvh !important;
     z-index: 1200 !important;
-    transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    transition: left 0.3s ease, visibility 0s 0.3s !important;
     box-shadow: 4px 0 24px rgba(0, 0, 0, 0.18) !important;
   }
 
   .sidebar.mobile-open {
     left: 0 !important;
+    visibility: visible;
+    transition-delay: 0s !important;
+  }
+
+  .app-layout {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .mobile-top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 12px;
+    background: var(--bg-secondary);
+  }
+
+  .mobile-top-bar button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .top-navbar > div {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .mobile-stack {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .mobile-stack > *,
+  .card {
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 
   .sidebar-mobile-backdrop {
@@ -2282,5 +2318,62 @@ textarea.form-control {
 
   html {
     @apply font-sans;
+  }
+}
+@media (max-width: 1024px), (max-height: 740px) {
+  .auth-screen {
+    width: 100%;
+    height: auto;
+    min-height: 100dvh;
+    padding: 16px;
+  }
+
+  .auth-panel {
+    width: 100%;
+    max-width: 880px;
+    height: auto;
+    align-items: stretch;
+  }
+
+  .auth-art {
+    height: auto;
+  }
+
+  .auth-art > img {
+    position: absolute;
+    inset: 0;
+  }
+
+  .auth-form {
+    height: auto;
+    min-width: 0;
+  }
+
+  .auth-form .card {
+    margin: 0;
+    padding: 24px 16px !important;
+  }
+
+  .auth-form input {
+    font-size: 16px;
+    min-height: 44px;
+  }
+
+  .auth-form .btn {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 768px) {
+  .auth-panel {
+    max-width: 440px;
+  }
+
+  .auth-art {
+    display: none;
+  }
+
+  .auth-form {
+    width: 100%;
   }
 }

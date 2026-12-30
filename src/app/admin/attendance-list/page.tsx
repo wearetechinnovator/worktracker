@@ -661,7 +661,7 @@ export default function AttendanceListPage() {
           marginBottom: 14,
         }}
       >
-        <div
+        <div className="mobile-stack"
           style={{
             display: "grid",
             gridTemplateColumns:

@@ -246,7 +246,7 @@ export default function SettingsPage() {
             Punch In Timing Window
           </h3>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginBottom: '16px' }}>
+          <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginBottom: '16px' }}>
             <div>
               <CustomTimePicker
                 label="Start Time"
@@ -272,7 +272,7 @@ export default function SettingsPage() {
             Punch Out Timing Window
           </h3>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginBottom: '16px' }}>
+          <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginBottom: '16px' }}>
             <div>
               <CustomTimePicker
                 label="Start Time"

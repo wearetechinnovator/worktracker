@@ -470,7 +470,7 @@ export default function PunchPage() {
           <p style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', marginBottom: '14px' }}>
             Select an employee to manually punch in/out on their behalf or specify custom punch time if they forgot.
           </p>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px', alignItems: 'flex-start' }}>
+          <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px', alignItems: 'flex-start' }}>
             <div>
               <label className="form-label" style={{ fontSize: '0.75rem', fontWeight: 700 }}>Select Employee</label>
               <select
@@ -513,7 +513,7 @@ export default function PunchPage() {
       <div className="card" style={{ marginBottom: '24px' }}>
         <h3 className="card-title" style={{ marginBottom: '20px' }}>Today&apos;s Attendance</h3>
 
-        <div style={{
+        <div className="mobile-stack" style={{
           display: 'grid',
           gridTemplateColumns: '1fr 1fr',
           gap: '20px',

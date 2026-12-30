@@ -204,7 +204,7 @@ export default function PunchPage() {
       {attendance && (
         <div className="card">
           <h3 className="card-title" style={{ marginBottom: '16px' }}>Today's Record</h3>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px', marginBottom: '16px' }}>
+          <div className="mobile-stack" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px', marginBottom: '16px' }}>
             <div>
               <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginBottom: '4px' }}>
                 Status
@@ -231,7 +231,7 @@ export default function PunchPage() {
             </div>
           </div>
 
-          <div style={{
+          <div className="mobile-stack" style={{
             display: 'grid',
             gridTemplateColumns: '1fr 1fr',
             gap: '16px',

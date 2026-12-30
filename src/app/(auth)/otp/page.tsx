@@ -147,11 +147,11 @@ export default function OtpPage() {
 	const isComplete = otp.every(Boolean);
 
 	return (
-		<div className="h-screen w-screen bg-blue-100 flex items-center justify-center">
-			<div className="h-[80%] w-[70%] bg-white flex overflow-hidden rounded-2xl shadow-lg">
+		<div className="auth-screen h-screen w-screen bg-blue-100 flex items-center justify-center">
+			<div className="auth-panel h-[80%] w-[70%] bg-white flex overflow-hidden rounded-2xl shadow-lg">
 
 				{/* ================= LEFT SIDE ================= */}
-				<div className="w-1/2 h-full relative overflow-hidden">
+				<div className="auth-art w-1/2 h-full relative overflow-hidden">
 					<img
 						src={otpImage}
 						alt="Verify email"
@@ -197,7 +197,7 @@ export default function OtpPage() {
 				</div>
 
 				{/* ================= RIGHT SIDE ================= */}
-				<div className="w-1/2 h-full flex items-center justify-center">
+				<div className="auth-form w-1/2 h-full flex items-center justify-center">
 
 					<div
 						className="card"
@@ -305,6 +305,7 @@ export default function OtpPage() {
 										}
 										style={{
 											width: "44px",
+											minWidth: 0,
 											height: "48px",
 											textAlign: "center",
 											fontSize: "1.1rem",
