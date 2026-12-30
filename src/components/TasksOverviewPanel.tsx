@@ -566,17 +566,17 @@ export default function TasksOverviewPanel({
       className={className}
       style={{
         backgroundColor: '#ffffff',
-        borderRadius: 20,
+        borderRadius: 12,
         border: '1px solid #e2e8f0',
         boxShadow: '0 1px 4px rgba(0,0,0,0.06)',
-        padding: '24px 24px 20px 24px',
+        padding: '16px',
         display: 'flex',
         flexDirection: 'column',
-        gap: 20,
+        gap: 12,
       }}
     >
       {/* Top Header */}
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, borderBottom: '1px solid #f1f5f9', paddingBottom: 16 }}>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, borderBottom: '1px solid #f1f5f9', paddingBottom: 10 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
           <div style={{ width: 36, height: 36, borderRadius: 10, backgroundColor: '#eff6ff', color: '#2563eb', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <CheckSquare size={18} />
@@ -731,7 +731,7 @@ export default function TasksOverviewPanel({
             <span
               style={{
                 padding: '1px 6px',
-                borderRadius: 20,
+                borderRadius: 12,
                 fontSize: 10,
                 fontWeight: 700,
                 backgroundColor: urgentOnly ? 'rgba(255,255,255,0.25)' : '#fee2e2',
@@ -848,20 +848,11 @@ export default function TasksOverviewPanel({
                 style={{
                   borderRadius: '12px',
                   border: '1px solid #e2e8f0',
-                  borderLeft: isUrgent
-                    ? '3px solid #ef4444'
-                    : isCompleted
-                      ? '3px solid #10b981'
-                      : isReview
-                        ? '3px solid #8b5cf6'
-                        : activeWork
-                          ? '3px solid #3b82f6'
-                          : '3px solid #cbd5e1',
                   backgroundColor: isUrgent ? '#fff5f5' : '#ffffff',
-                  padding: '14px 16px',
+                  padding: '10px 12px',
                   display: 'flex',
                   flexDirection: 'column',
-                  gap: '10px',
+                  gap: '6px',
                   transition: 'box-shadow 0.15s',
                 }}
                 onMouseEnter={e => (e.currentTarget.style.boxShadow = '0 2px 8px rgba(0,0,0,0.08)')}
